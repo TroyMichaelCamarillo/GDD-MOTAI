@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 699c33879ed89dc49a756047f7236564, type: 3}
+  m_Name: NPCData_Troy
+  m_EditorClassIdentifier: Assembly-CSharp::NPCData
+  npcName: Troy
+  npcPortrait: {fileID: -6543649523239102454, guid: 656538f90a5409644a33b5e1eaf73406, type: 3}
+  dialogue:
+  - 'Ayo bruv wassup?
+
+'
+  - Goodluck with y'er game cuh!
+  - 'Troy Michael Camarillo on FB
+
+'
+  - 'HMU..
+
+'
